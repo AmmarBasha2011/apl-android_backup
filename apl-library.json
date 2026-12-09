@@ -1,20 +1,20 @@
 {
-  "name": "android_backup",
-  "package": "android_backup",
-  "version": "1.0.0",
-  "title": "مكتبة android_backup — مكتبة android_backup للغة APL للغة APL",
-  "description": "مكتبة android_backup للغة APL. كلمات عربية للغة APL تلف حزمة android_backup.",
-  "entry": "android_backup_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "android_backup"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "android_backup"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-android_backup"
+ "name": "android_backup",
+ "package": "android_backup",
+ "version": "1.0.0",
+ "title": "مكتبة android_backup للغة APL",
+ "description": "مكتبة android_backup للغة APL. كلمات عربية للغة APL تلف حزمة android_backup.",
+ "entry": "android_backup_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "android_backup"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "android_backup"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-android_backup"
 }
