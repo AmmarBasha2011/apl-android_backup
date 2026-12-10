@@ -3,7 +3,7 @@
  "package": "android_backup",
  "version": "1.0.0",
  "title": "مكتبة android_backup للغة APL",
- "description": "مكتبة android_backup للغة APL. كلمات عربية للغة APL تلف حزمة android_backup.",
+ "description": "فك حزم نسخ أندرويد الاحتياطية وإعادة بنائها بأسماء عربية: فتح النسخة وقراءتها وإغلاقها.",
  "entry": "android_backup_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
